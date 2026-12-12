@@ -1,0 +1,46 @@
+[project]
+name = "sec-supply-chain"
+version = "0.1.0"
+description = "SEC supply-chain intelligence and SubQ ultra-long-context benchmark"
+readme = "README.md"
+requires-python = ">=3.12"
+dependencies = [
+    "openai>=1.60.0",
+    "httpx>=0.28.0",
+    "lxml>=5.3.0",
+    "beautifulsoup4>=4.12.0",
+    "pydantic>=2.10.0",
+    "pyyaml>=6.0.2",
+    "tiktoken>=0.8.0",
+    "polars>=1.17.0",
+    "numpy>=2.1.0",
+    "networkx>=3.4.0",
+    "plotly>=5.24.0",
+    "duckdb>=1.1.0",
+    "pyarrow>=18.0.0",
+]
+
+[project.optional-dependencies]
+dev = [
+    "pytest>=8.3.0",
+    "pytest-cov>=6.0.0",
+]
+
+[project.scripts]
+sec-supply-chain = "sec_supply_chain.cli:main"
+
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = ["src"]
+
+[tool.uv]
+package = true
+
+[dependency-groups]
+dev = [
+    "pytest>=8.3.0",
+]

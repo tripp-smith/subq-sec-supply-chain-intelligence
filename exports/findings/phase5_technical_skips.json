@@ -1,0 +1,74 @@
+{
+  "plan_hash": "a8cec72bd38efe4389fd8339fba32556978d31c91ead17c7933eca45dc441765",
+  "recorded_at_utc": "2026-12-08T04:17:23+00:00",
+  "technical_skips": [
+    {
+      "stage_id": "A_T2",
+      "layout": "B",
+      "reason": "Repeated SubQ RemoteProtocolError: server disconnected without response on ~970k-token inputs after ~340s; A layout succeeded once.",
+      "attempts": 4
+    },
+    {
+      "stage_id": "A_T3",
+      "layout": "A",
+      "reason": "SubQ server disconnected without response on ~2M-token dilution corpus (~6.2MB payload).",
+      "attempts": 1
+    },
+    {
+      "stage_id": "A_T3",
+      "layout": "B",
+      "reason": "Not attempted after A layout server disconnect; same corpus scale.",
+      "attempts": 0
+    }
+  ],
+  "completed_stages": [
+    "A_T0",
+    "A_T1",
+    "C_oracle",
+    "C_retrieval",
+    "C_no_evidence",
+    "A_T2_LA"
+  ],
+  "direct_context_t3": "unavailable_due_to_provider_disconnect",
+  "retry_2026_12_08": {
+    "A_T2_B": {
+      "run_id": "run_f418cf713904de9ec8cb3b3cdd602713",
+      "result": "server_disconnect",
+      "detail": "RemoteProtocolError: Server disconnected without sending a response."
+    },
+    "A_T3_A": {
+      "run_id": "run_8345d8cf347470d9dcb1aa0e56ebea7c",
+      "result": "server_disconnect",
+      "detail": "connection:APIConnectionError:APIConnectionError('Connection error.')|cause=RemoteProtocolError:RemoteProtocolError('Server disconnected without sending a response.')"
+    },
+    "backoff_seconds_between": 720,
+    "stopped": true
+  },
+  "updated_at_utc": "2026-12-09T03:01:18+00:00",
+  "retry_2026_12_08_morning": {
+    "A_T2_B": {
+      "run_id": "run_e3bc1e5161b51ce057c6d34d3f9d58cd",
+      "result": "server_disconnect"
+    },
+    "A_T3_A": {
+      "run_id": "run_cf78cab5395812eea3da2f5244d5737f",
+      "result": "server_disconnect"
+    },
+    "A_T3_B": {
+      "result": "not_attempted"
+    }
+  },
+  "retry_file_id_2026_12_08": {
+    "method": "POST /v1/files purpose=assistants then Responses input_file+file_id",
+    "A_T2_A": {
+      "run_id": "run_803696ae1041d107aae8b8eebc4c66f0",
+      "result": "server_disconnect_after_upload",
+      "file_id": "file_01a258b4d9b27c95807a35b22084246f"
+    },
+    "A_T3_A": {
+      "run_id": "run_f3df5a6957943f298b4045ad31bc93cd",
+      "result": "server_disconnect_after_upload"
+    },
+    "note": "Upload reached status=processed; generation still disconnected ~6m with no response."
+  }
+}

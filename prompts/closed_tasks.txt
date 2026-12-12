@@ -1,0 +1,6 @@
+Answer every question in the batch independently using only the supplied corpus.
+Return a single JSON object with an "answers" array containing exactly one object
+per question_id, with no duplicates and no omissions.
+Use the closed benchmark schema: answerability, answer, confidence, claims,
+calculations, limitations, and missing_evidence.
+Do not reveal assumed tier, layout treatment, or gold evidence identifiers.

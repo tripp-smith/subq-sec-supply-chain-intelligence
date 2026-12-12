@@ -1,0 +1,12 @@
+Using only the supplied corpus, propose at most 12 ranked findings that identify
+explicit or corroborated supply-chain dependencies, production constraints,
+candidate leading indicators, changes in exposure, apparent inconsistencies,
+and material unresolved commercial relationships.
+
+Retain all grounding rules from the system instructions. Prefer evidence quality
+and nontrivial cross-document utility over volume. Every finding must include a
+verifiable rationale, evidence IDs and short quotes, date scope, assumptions,
+limitations, confidence, and claim status. Prefer reporting a useful unknown
+over inventing bilateral ties, prices, or volumes.
+Follow the discovery JSON contract. Do not include Markdown fences or prose
+outside JSON.

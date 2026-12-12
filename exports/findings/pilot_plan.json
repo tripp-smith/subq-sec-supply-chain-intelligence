@@ -1,0 +1,113 @@
+{
+  "plan_type": "pilot",
+  "created_at_utc": "2026-12-08T02:50:34+00:00",
+  "model": "subq-savant-1.4",
+  "free_until_utc": "2026-12-13T23:59:59Z",
+  "shadow_uses_paid_floors": true,
+  "prior_preflight_shadow_usd": "0.0237",
+  "hard_ceiling_usd": "4.00",
+  "untouched_reserve_usd": "1.00",
+  "estimation_uplift": 0.05,
+  "corpus_policy": "p0_full",
+  "line_items": [
+    {
+      "stage": "preflight_done",
+      "input_tokens_nominal": 0,
+      "requests": 0,
+      "shadow_reserve_usd": "0.0237",
+      "notes": "already executed"
+    },
+    {
+      "stage": "A_T0",
+      "input_tokens_nominal": 128000,
+      "requests": 2,
+      "shadow_reserve_usd": "0.0508",
+      "notes": "dilution layouts A/B"
+    },
+    {
+      "stage": "A_T1",
+      "input_tokens_nominal": 500000,
+      "requests": 2,
+      "shadow_reserve_usd": "0.1290",
+      "notes": "dilution layouts A/B"
+    },
+    {
+      "stage": "A_T2",
+      "input_tokens_nominal": 1000000,
+      "requests": 2,
+      "shadow_reserve_usd": "0.2340",
+      "notes": "dilution layouts A/B"
+    },
+    {
+      "stage": "A_T3",
+      "input_tokens_nominal": 2000000,
+      "requests": 2,
+      "shadow_reserve_usd": "0.4440",
+      "notes": "dilution layouts A/B"
+    },
+    {
+      "stage": "A_T4",
+      "input_tokens_nominal": 3000000,
+      "requests": 2,
+      "shadow_reserve_usd": "0.6540",
+      "notes": "stress; admit if safe"
+    },
+    {
+      "stage": "A_T5",
+      "input_tokens_nominal": 3800000,
+      "requests": 2,
+      "shadow_reserve_usd": "0.8220",
+      "notes": "stress; admit if safe"
+    },
+    {
+      "stage": "B_E500K",
+      "input_tokens_nominal": 500000,
+      "requests": 1,
+      "shadow_reserve_usd": "0.0645",
+      "notes": "expansion"
+    },
+    {
+      "stage": "B_E2M",
+      "input_tokens_nominal": 2000000,
+      "requests": 1,
+      "shadow_reserve_usd": "0.2220",
+      "notes": "expansion"
+    },
+    {
+      "stage": "C_oracle",
+      "input_tokens_nominal": 32000,
+      "requests": 2,
+      "shadow_reserve_usd": "0.0308",
+      "notes": "short baseline"
+    },
+    {
+      "stage": "C_retrieval",
+      "input_tokens_nominal": 64000,
+      "requests": 2,
+      "shadow_reserve_usd": "0.0374",
+      "notes": "bm25_only"
+    },
+    {
+      "stage": "C_no_evidence",
+      "input_tokens_nominal": 4000,
+      "requests": 2,
+      "shadow_reserve_usd": "0.0248",
+      "notes": "control"
+    },
+    {
+      "stage": "D_discovery",
+      "input_tokens_nominal": 2000000,
+      "requests": 2,
+      "shadow_reserve_usd": "0.4440",
+      "notes": "full-P0 pack"
+    }
+  ],
+  "total_shadow_usd_including_preflight": "3.1810",
+  "operator_approval_required": true,
+  "notes": [
+    "Actual billing may be $0 during free window; shadow ledger still uses paid floors.",
+    "Confirm console free/preview status and autotopup before --live.",
+    "T4/T5 subject to admission checks."
+  ],
+  "plan_hash": "a8cec72bd38efe4389fd8339fba32556978d31c91ead17c7933eca45dc441765"
+}

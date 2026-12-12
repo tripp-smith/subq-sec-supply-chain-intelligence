@@ -1,0 +1,20 @@
+retrieval:
+  chunk_tokens_min: 512
+  chunk_tokens_max: 1024
+  preserve_headings: true
+  preserve_table_integrity: true
+  bm25:
+    enabled: true
+  embeddings:
+    enabled: false
+    provider: local
+    # Set when a pinned local sentence-transformer or Ollama model is available.
+    model: null
+    paid_calls_forbidden: true
+  fusion:
+    method: reciprocal_rank_fusion
+    k: 60
+  packing:
+    per_question_quota_before_dedupe: 8
+    total_input_cap: 64000
+  gold_isolation: true

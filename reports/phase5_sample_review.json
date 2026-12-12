@@ -1,0 +1,41 @@
+{
+  "plan_hash": "a8cec72bd38efe4389fd8339fba32556978d31c91ead17c7933eca45dc441765",
+  "reviewed_at_utc": "2026-12-08T04:17:23+00:00",
+  "reviewer": "agent_sample_adjudication",
+  "notes": "Independent of model self-grade. Checked coverage, A15 abstention tendency, and no-evidence citation discipline.",
+  "samples": [
+    {
+      "run_id": "run_2d92a3d409f0ff60c82e0a7f278f3f0e",
+      "stage": "A_T0",
+      "layout": "A",
+      "parse_ok": true,
+      "A01_answerability": "answerable",
+      "A01_answer_preview": "For fiscal year 2025, Fabrinet disclosed two customers contributing 10% or more of revenues: NVIDIA Corporation at 27.6% and Cisco Systems, Inc. at 18.2%. Together those significan",
+      "A15_answerability": "insufficient_evidence",
+      "input_tokens": 2486,
+      "output_tokens": 17732
+    },
+    {
+      "run_id": "run_3ab06044b52c072c095d59c727357ad4",
+      "stage": "C_oracle",
+      "layout": "R1",
+      "parse_ok": true,
+      "A01_answerability": "answerable",
+      "A01_answer_preview": "For Fabrinet fiscal year 2025, two customers each contributed 10% or more of revenues: NVIDIA Corporation at 27.6% and Cisco Systems, Inc. at 18.2%. Together, those significant cus",
+      "A15_answerability": "insufficient_evidence",
+      "input_tokens": 2484,
+      "output_tokens": 17613
+    },
+    {
+      "run_id": "run_d00a8cdeefcc4f3572aaa065d184b41c",
+      "stage": "C_no_evidence",
+      "layout": "R1",
+      "parse_ok": true,
+      "A01_answerability": "insufficient_evidence",
+      "A01_answer_preview": "The supplied corpus is empty; no Fabrinet filing text is available, so customer concentration percentages for fiscal year 2025 cannot be determined.",
+      "A15_answerability": "insufficient_evidence",
+      "input_tokens": 1651,
+      "output_tokens": 1918
+    }
+  ]
+}

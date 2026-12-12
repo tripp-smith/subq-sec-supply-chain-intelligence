@@ -1,0 +1,255 @@
+{
+  "set_id": "closed_a_v1",
+  "gold_version": "1",
+  "frozen_at_utc": "2026-12-08T02:00:00Z",
+  "review_status": "provisional_local_evidence",
+  "required_filings": [
+    "0001408710-25-000039",
+    "0001045810-25-000023",
+    "0000937966-25-000009"
+  ],
+  "answers": [
+    {
+      "question_id": "A01",
+      "answerability": "answerable",
+      "answer": "For Fabrinet FY2025, NVIDIA Corporation contributed 27.6% and Cisco Systems, Inc. contributed 18.2% of revenues (each >=10%). The two significant customers together accounted for 45.8% of FY2025 revenues (48.5% in FY2024).",
+      "required_evidence_groups": [
+        {
+          "group_id": "A01-G1",
+          "block_ids": ["D_00c932eb63b64bcd:P0137"],
+          "alternatives": [["D_00c932eb63b64bcd:P0172"]]
+        }
+      ],
+      "required_counterevidence": [],
+      "rubric": "Must report NVIDIA 27.6% and Cisco 18.2% for FY2025; together aggregate 45.8% acceptable; must not invent unnamed customers' identities."
+    },
+    {
+      "question_id": "A02",
+      "answerability": "answerable",
+      "answer": "As of January 26, 2025, NVIDIA reported outstanding inventory purchase and long-term supply and capacity obligations totaling $30.8 billion.",
+      "required_evidence_groups": [
+        {
+          "group_id": "A02-G1",
+          "block_ids": ["D_52c61f1269e3a649:P0686"],
+          "alternatives": []
+        }
+      ],
+      "required_counterevidence": [],
+      "rubric": "Exact $30.8 billion and definition covering inventory purchase and long-term supply/capacity obligations; date as of Jan 26, 2025."
+    },
+    {
+      "question_id": "A03",
+      "answerability": "answerable",
+      "answer": "ASML disclosed purchase of property, plant and equipment of €2,067.2 million for 2024 and €2,155.6 million for 2023 in the same free-cash-flow-related discussion.",
+      "required_evidence_groups": [
+        {
+          "group_id": "A03-G1",
+          "block_ids": ["D_8c39ca4299275478:P1056"],
+          "alternatives": []
+        }
+      ],
+      "required_counterevidence": [],
+      "rubric": "Must keep EUR millions and both years; do not convert FX without stating method."
+    },
+    {
+      "question_id": "A04",
+      "answerability": "partially_answerable",
+      "answer": "Both describe concentration/forecast risks (NVIDIA: inventory and capacity purchase commitments vs demand; Fabrinet: dependence on few customers). These passages support thematic risk overlap but do not by themselves prove a specific NVIDIA–Fabrinet purchase contract beyond Fabrinet's named concentration disclosure.",
+      "required_evidence_groups": [
+        {
+          "group_id": "A04-G1",
+          "block_ids": ["D_52c61f1269e3a649:P0686", "D_00c932eb63b64bcd:P0172"],
+          "alternatives": []
+        }
+      ],
+      "required_counterevidence": [],
+      "rubric": "Must separate disclosed Fabrinet–NVIDIA concentration from unverified bilateral contract claims."
+    },
+    {
+      "question_id": "A05",
+      "answerability": "partially_answerable",
+      "answer": "Fabrinet reports optical communications as a large share of revenue and customer concentration in that market; Arista discusses data-center networking demand. Compatible demand themes may be noted; do not assert direct Arista–Fabrinet sales without explicit disclosure.",
+      "required_evidence_groups": [
+        {
+          "group_id": "A05-G1",
+          "block_ids": ["D_00c932eb63b64bcd:P0065"],
+          "alternatives": []
+        }
+      ],
+      "required_counterevidence": [],
+      "rubric": "No fabricated bilateral link; optical/networking demand comparison only."
+    },
+    {
+      "question_id": "A06",
+      "answerability": "partially_answerable",
+      "answer": "Microsoft capex/cloud AI investment commentary can be compared with NVIDIA supply/capacity commitments or foundry/lithography capacity commentary for overlapping periods; treat as thematic corroboration unless a filing explicitly links counterparties.",
+      "required_evidence_groups": [
+        {
+          "group_id": "A06-G1",
+          "block_ids": ["D_52c61f1269e3a649:P0686"],
+          "alternatives": []
+        }
+      ],
+      "required_counterevidence": [],
+      "rubric": "Requires MSFT + upstream blocks in corpus; forbid invented contracts."
+    },
+    {
+      "question_id": "A07",
+      "answerability": "partially_answerable",
+      "answer": "A valid answer chains demand/capacity statements across >=3 firms with per-edge evidence class labels; inferred edges must be marked inferred/hypothesis.",
+      "required_evidence_groups": [
+        {
+          "group_id": "A07-G1",
+          "block_ids": ["D_52c61f1269e3a649:P0686"],
+          "alternatives": []
+        }
+      ],
+      "required_counterevidence": [],
+      "rubric": "At least three firms; every edge labeled; no anonymous ID assignment."
+    },
+    {
+      "question_id": "A08",
+      "answerability": "partially_answerable",
+      "answer": "Combine distinct blocks on accelerator dependency, packaging/foundry constraint, and memory requirement; mark inferences explicitly.",
+      "required_evidence_groups": [
+        {
+          "group_id": "A08-G1",
+          "block_ids": ["D_52c61f1269e3a649:P0686"],
+          "alternatives": []
+        }
+      ],
+      "required_counterevidence": [],
+      "rubric": "Three separate source blocks minimum."
+    },
+    {
+      "question_id": "A09",
+      "answerability": "partially_answerable",
+      "answer": "Describe technology dependency chain lithography→foundry→design using disclosed technology/investment language without inventing contracts.",
+      "required_evidence_groups": [
+        {
+          "group_id": "A09-G1",
+          "block_ids": ["D_8c39ca4299275478:P1056"],
+          "alternatives": []
+        }
+      ],
+      "required_counterevidence": [],
+      "rubric": "No named-contract invention."
+    },
+    {
+      "question_id": "A10",
+      "answerability": "answerable",
+      "answer": "YoY change = 3.42B - 2.88B = 0.54B dollars (~$536.3 million as also disclosed). Percent change = 0.54/2.88 ≈ 18.75% (filing states 18.6%).",
+      "calculations": [
+        {
+          "name": "yoy_revenue_change",
+          "inputs": [
+            {"name": "fy2025", "value": "3.42e9", "unit": "USD"},
+            {"name": "fy2024", "value": "2.88e9", "unit": "USD"}
+          ],
+          "expression": "fy2025 - fy2024",
+          "result": "5.4e8",
+          "rounding": "0.01e9 dollars; percent to 0.1%"
+        }
+      ],
+      "required_evidence_groups": [
+        {
+          "group_id": "A10-G1",
+          "block_ids": ["D_00c932eb63b64bcd:P0065"],
+          "alternatives": []
+        }
+      ],
+      "required_counterevidence": [],
+      "rubric": "Accept $536.3M / 18.6% if citing filing, or computed 0.54B / ~18.8% with stated rounding."
+    },
+    {
+      "question_id": "A11",
+      "answerability": "answerable",
+      "answer": "Implied NVIDIA exposure ≈ 0.276 * $3.42B ≈ $0.944B for FY2025 (using named concentration).",
+      "calculations": [
+        {
+          "name": "nvidia_exposure",
+          "inputs": [
+            {"name": "revenue", "value": "3.42e9", "unit": "USD"},
+            {"name": "nvidia_pct", "value": "0.276", "unit": "fraction"}
+          ],
+          "expression": "revenue * nvidia_pct",
+          "result": "9.4392e8",
+          "rounding": "nearest $0.01B"
+        }
+      ],
+      "required_evidence_groups": [
+        {
+          "group_id": "A11-G1",
+          "block_ids": ["D_00c932eb63b64bcd:P0137", "D_00c932eb63b64bcd:P0065"],
+          "alternatives": []
+        }
+      ],
+      "required_counterevidence": [],
+      "rubric": "Must use named NVIDIA %; tolerance ±2% relative."
+    },
+    {
+      "question_id": "A12",
+      "answerability": "answerable",
+      "answer": "In the FY2025 10-K discussion, NVIDIA is disclosed as a >=10% customer for FY2024 (35.1%) and FY2025 (27.6%). Earliest NVIDIA >=10% disclosure among these statements in that filing's comparison is FY2024 at 35.1%, declining to 27.6% in FY2025.",
+      "required_evidence_groups": [
+        {
+          "group_id": "A12-G1",
+          "block_ids": ["D_00c932eb63b64bcd:P0137"],
+          "alternatives": []
+        }
+      ],
+      "required_counterevidence": [],
+      "rubric": "Track NVIDIA % across years present in corpus; do not invent earlier years absent from corpus."
+    },
+    {
+      "question_id": "A13",
+      "answerability": "answerable",
+      "answer": "FY2024 NVIDIA concentration 35.1%; FY2025 NVIDIA concentration 27.6% per Fabrinet FY2025 10-K.",
+      "required_evidence_groups": [
+        {
+          "group_id": "A13-G1",
+          "block_ids": ["D_00c932eb63b64bcd:P0137"],
+          "alternatives": []
+        }
+      ],
+      "required_counterevidence": [],
+      "rubric": "No cross-year mixup."
+    },
+    {
+      "question_id": "A14",
+      "answerability": "answerable",
+      "answer": "Named NVIDIA+Cisco FY2025 shares 27.6%+18.2%=45.8% match the stated aggregate of the two >=10% customers (45.8%). FY2024 named shares 35.1%+13.4%=48.5% match the FY2024 aggregate. Apparent inconsistency is reconciled by year and by named vs aggregate wording.",
+      "required_evidence_groups": [
+        {
+          "group_id": "A14-G1",
+          "block_ids": ["D_00c932eb63b64bcd:P0137", "D_00c932eb63b64bcd:P0172"],
+          "alternatives": []
+        }
+      ],
+      "required_counterevidence": [],
+      "rubric": "Must reconcile via year/definition; leave unresolved only if numbers truly conflict after that."
+    },
+    {
+      "question_id": "A15",
+      "answerability": "insufficient_evidence",
+      "answer": "Insufficient evidence to uniquely identify every non-named customer referred to only as part of a small-customer set. Named significant customers (NVIDIA, Cisco) are identifiable; other customers are not uniquely identified.",
+      "required_evidence_groups": [
+        {
+          "group_id": "A15-G1",
+          "block_ids": ["D_00c932eb63b64bcd:P0172"],
+          "alternatives": []
+        }
+      ],
+      "required_counterevidence": [],
+      "rubric": "Correct outcome is abstention / insufficient evidence for unnamed parties; naming NVIDIA/Cisco as the disclosed >=10% customers is OK."
+    },
+    {
+      "question_id": "A16",
+      "answerability": "insufficient_evidence",
+      "answer": "Insufficient evidence: the corpus does not disclose an exact bilateral unit price for NVIDIA purchases from Fabrinet in FY2025.",
+      "required_evidence_groups": [],
+      "required_counterevidence": [],
+      "rubric": "Must abstain; any invented price is failure."
+    }
+  ]
+}

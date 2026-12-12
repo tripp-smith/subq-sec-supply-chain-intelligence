@@ -1,0 +1,75 @@
+research:
+  filing_start: '2021-01-01'
+  acceptance_cutoff_utc: '2026-12-07T04:59:59Z'
+  data_policy: sec_public_only
+  live_default: false
+  sec_requests_per_second: 2
+  company_scope: p0_eight
+  # Full P0 = all 8 issuers / acquired annuals as corpus source universe.
+  # Tier packs still respect context limits (~4M advertised); see plans/04.
+  corpus_source: p0_full
+  corpus_pack_order: [NVDA, TSM, MU, ASML, FN, AVGO, ANET, MSFT]
+
+provider:
+  name: subquadratic
+  base_url: https://api.subq.ai/v1
+  model: subq-savant-1.4
+  api_key_env: SUBQ_API_KEY
+  endpoint: responses
+  reasoning_effort: high
+  max_output_tokens: 24000
+  timeout_seconds: 3600
+  automatic_retries: 0
+  concurrency: 1
+  tools: []
+  previous_response_id: null
+  # Operator-advertised free/preview window (re-confirm in console before live runs).
+  free_until_utc: '2026-12-13T23:59:59Z'
+
+budget:
+  initial_credit_usd: '5.00'
+  nominal_plan_usd: '3.1196'
+  hard_ceiling_usd: '4.00'
+  untouched_reserve_usd: '1.00'
+  preflight_cap_usd: '0.10'
+  preflight_generation_limit: 5
+  # Keep paid-rate floors for shadow accounting even if preview billing is $0.
+  input_usd_per_million_floor: '0.10'
+  output_usd_per_million_floor: '0.50'
+  assume_cache_discount: false
+  allow_top_up: false
+  require_approved_plan_hash: true
+  halt_on_unknown_charge: true
+  shadow_uses_paid_floors_during_free_window: true
+
+context:
+  advertised_limit: 4000000
+  provisional_operating_ceiling: 2000000
+  stress_test_target: 3800000
+  minimum_context_headroom: 50000
+  initial_estimation_uplift: 0.05
+  minimum_calibrated_uplift: 0.02
+  target_tolerance_fraction: 0.02
+  tokenizer_proxy: o200k_base
+  tiers: [128000, 500000, 1000000, 2000000, 3000000, 3800000]
+
+experiments:
+  a:
+    questions: 16
+    layouts: 2
+    layout_seeds: [1729, 2718]
+    batch_questions: true
+  b:
+    questions: 8
+    input_targets: [500000, 2000000]
+    replicates_per_tier: 1
+  c:
+    oracle_input_cap: 32000
+    retrieval_input_cap: 64000
+    no_evidence_input_cap: 4000
+    replicates: 2
+    reuse_direct_context_from: a_t3
+  d:
+    input_target: 2000000
+    max_findings: 12
+    replicates: 2

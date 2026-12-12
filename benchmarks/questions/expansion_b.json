@@ -1,0 +1,47 @@
+{
+  "set_id": "expansion_b_v1",
+  "frozen_at_utc": "2026-12-08T02:00:00Z",
+  "review_status": "provisional_local_evidence",
+  "questions": [
+    {
+      "question_id": "B01",
+      "case_type": "unanswerable_then_resolved",
+      "prompt": "What share of Fabrinet FY2025 revenue came from NVIDIA Corporation?"
+    },
+    {
+      "question_id": "B02",
+      "case_type": "unanswerable_then_resolved",
+      "prompt": "As of January 26, 2025, what were NVIDIA's outstanding inventory purchase and long-term supply/capacity obligations?"
+    },
+    {
+      "question_id": "B03",
+      "case_type": "partial_then_corroborated",
+      "prompt": "Is there corroborated evidence that Fabrinet's optical communications business is linked to AI/networking demand themes also discussed by Arista or NVIDIA?"
+    },
+    {
+      "question_id": "B04",
+      "case_type": "partial_then_corroborated",
+      "prompt": "Does ASML's 2024 PPE purchase level support an inference of continued lithography-tool manufacturing investment versus a sharp collapse versus 2023?"
+    },
+    {
+      "question_id": "B05",
+      "case_type": "counterevidence_changes",
+      "prompt": "Did Fabrinet's NVIDIA concentration increase or decrease from FY2024 to FY2025?"
+    },
+    {
+      "question_id": "B06",
+      "case_type": "counterevidence_changes",
+      "prompt": "Are Fabrinet's two >=10% customers anonymous in FY2025?"
+    },
+    {
+      "question_id": "B07",
+      "case_type": "stable_control",
+      "prompt": "What was Fabrinet FY2025 total revenue?"
+    },
+    {
+      "question_id": "B08",
+      "case_type": "stable_control",
+      "prompt": "What currency does ASML use when stating 2024 purchase of property, plant and equipment in the free-cash-flow discussion cited for A03?"
+    }
+  ]
+}

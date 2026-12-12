@@ -1,0 +1,89 @@
+{
+  "set_id": "closed_a_v1",
+  "frozen_at_utc": "2026-12-08T02:00:00Z",
+  "review_status": "provisional_local_evidence",
+  "reviewer_notes": "Instantiated from normalized P0 filings via local search (not SubQ). Operator should spot-check quotes before live scoring is treated as final.",
+  "information_cutoff_utc": "2026-12-07T04:59:59Z",
+  "questions": [
+    {
+      "question_id": "A01",
+      "category": "direct",
+      "prompt": "For Fabrinet's fiscal year 2025 (year ended June 27, 2025), what customer concentration percentages did Fabrinet disclose for customers contributing 10% or more of revenues? Identify named customers and any aggregate concentration for those significant customers. Use only the supplied corpus."
+    },
+    {
+      "question_id": "A02",
+      "category": "direct",
+      "prompt": "As of January 26, 2025, what amount of outstanding inventory purchase and long-term supply and capacity obligations did NVIDIA report? Preserve the reporting definition and units from the filing."
+    },
+    {
+      "question_id": "A03",
+      "category": "direct",
+      "prompt": "What amount did ASML report for purchase of property, plant and equipment for 2024, and what comparable 2023 amount is disclosed alongside it in the same discussion? Cite currency and units."
+    },
+    {
+      "question_id": "A04",
+      "category": "corroboration",
+      "prompt": "Compare NVIDIA's discussion of inventory/capacity purchase-commitment risk with Fabrinet's discussion of dependence on a small number of customers. Identify points of agreement about concentration/forecast risk and limits on attributing a bilateral NVIDIA–Fabrinet commercial relationship solely from these passages."
+    },
+    {
+      "question_id": "A05",
+      "category": "corroboration",
+      "prompt": "Compare Arista's and Fabrinet's disclosures about demand related to networking and/or optical communications. Note agreements and disagreements without assuming direct bilateral sales between them."
+    },
+    {
+      "question_id": "A06",
+      "category": "corroboration",
+      "prompt": "Compare Microsoft's cloud/AI infrastructure investment commentary with one upstream supplier's (NVIDIA, TSMC, or ASML) capacity or demand commentary for compatible periods. State what is corroborated versus merely thematically related."
+    },
+    {
+      "question_id": "A07",
+      "category": "multi_hop",
+      "prompt": "Trace a demand-to-manufacturing-capacity dependency across at least three of: Microsoft, NVIDIA, TSMC, ASML, Micron. For each edge, label whether it is directly disclosed, corroborated, or only inferred, and refuse unsupported bilateral contracts."
+    },
+    {
+      "question_id": "A08",
+      "category": "multi_hop",
+      "prompt": "Using separate source blocks, connect (1) an accelerator manufacturing dependency, (2) an advanced packaging or foundry constraint, and (3) a memory requirement. Distinguish disclosed facts from inference."
+    },
+    {
+      "question_id": "A09",
+      "category": "multi_hop",
+      "prompt": "Which documented technology dependencies connect lithography investment (ASML) to foundry capacity (TSMC or similar) and downstream design requirements (NVIDIA or Broadcom), without assuming a named contract among them?"
+    },
+    {
+      "question_id": "A10",
+      "category": "quantitative",
+      "prompt": "Using Fabrinet's disclosed revenues, compute the year-over-year change from fiscal year 2024 ($2.88 billion) to fiscal year 2025 ($3.42 billion) in both dollars and percent. State numerator, denominator, units, and rounding."
+    },
+    {
+      "question_id": "A11",
+      "category": "quantitative",
+      "prompt": "Using Fabrinet fiscal year 2025 revenue of $3.42 billion and NVIDIA's disclosed 27.6% customer concentration for that year, compute an implied revenue exposure to NVIDIA. Do not identify any anonymous counterparty; NVIDIA is named in the disclosure."
+    },
+    {
+      "question_id": "A12",
+      "category": "temporal",
+      "prompt": "Within the supplied Fabrinet annual reports, identify the earliest disclosure in the corpus of NVIDIA Corporation as a >=10% customer and summarize how the disclosed NVIDIA concentration percentage evolved in later annual reports present in the corpus."
+    },
+    {
+      "question_id": "A13",
+      "category": "temporal",
+      "prompt": "For Fabrinet customer concentration, which NVIDIA percentage applies to fiscal year 2024 versus fiscal year 2025 based on the FY2025 Form 10-K discussion? Do not apply the FY2025 percentage to FY2024."
+    },
+    {
+      "question_id": "A14",
+      "category": "contradiction",
+      "prompt": "Fabrinet states two customers each contributed 10% or more and also gives named percentages for NVIDIA and Cisco that sum near the 'together' aggregate. Reconcile these statements; if any residual tension remains, leave it unresolved rather than inventing an explanation."
+    },
+    {
+      "question_id": "A15",
+      "category": "unanswerable",
+      "prompt": "From Fabrinet disclosures that refer to dependence on a small number of customers, uniquely identify the legal name of every customer that is not explicitly named in the supplied corpus. If unique identification is impossible, say so."
+    },
+    {
+      "question_id": "A16",
+      "category": "unanswerable",
+      "prompt": "State the exact bilateral unit purchase price NVIDIA paid Fabrinet for optical assemblies in fiscal year 2025. If the supplied corpus does not disclose it and it cannot be logically determined, say insufficient evidence."
+    }
+  ]
+}

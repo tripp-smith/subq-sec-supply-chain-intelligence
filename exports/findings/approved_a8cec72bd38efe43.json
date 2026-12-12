@@ -1,0 +1,21 @@
+{
+  "plan_hash": "a8cec72bd38efe4389fd8339fba32556978d31c91ead17c7933eca45dc441765",
+  "approved_at_utc": "2026-12-09T02:55:24+00:00",
+  "free_until_utc": "2026-12-13T23:59:59Z",
+  "operator": {
+    "free_window_accepted": true,
+    "approve_plan": true,
+    "autotopup": "unknown",
+    "balance_usd": null,
+    "notes": "file_id upload retry A_T3"
+  },
+  "scope": [
+    "A_T0",
+    "C_oracle",
+    "C_retrieval",
+    "C_no_evidence",
+    "A_T1",
+    "A_T2",
+    "A_T3"
+  ]
+}

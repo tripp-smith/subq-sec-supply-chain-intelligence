@@ -1,0 +1,55 @@
+# P0 eight-issuer research universe (spec §3.1)
+# CIK values are resolved at acquire time from SEC ticker index; placeholders optional.
+p0:
+  - ticker: NVDA
+    name: NVIDIA Corporation
+    annual_form: 10-K
+    role: Accelerator design, networking, foundry and packaging dependence, inventory and commitments
+  - ticker: TSM
+    name: Taiwan Semiconductor Manufacturing Company
+    annual_form: 20-F
+    role: Advanced-node fabrication, packaging, capacity, investment and geographic concentration
+  - ticker: MU
+    name: Micron Technology
+    annual_form: 10-K
+    role: DRAM, NAND, high-bandwidth memory, inventory, production and capital expenditure
+  - ticker: ASML
+    name: ASML Holding
+    annual_form: 20-F
+    role: Lithography, equipment demand, order activity, capacity and export restrictions
+  - ticker: FN
+    name: Fabrinet
+    annual_form: 10-K
+    role: Optical and precision manufacturing, customer concentration, manufacturing geography
+  - ticker: AVGO
+    name: Broadcom
+    annual_form: 10-K
+    role: Custom accelerators, networking, concentration, fabrication dependencies
+  - ticker: ANET
+    name: Arista Networks
+    annual_form: 10-K
+    role: Data-center networking, merchant silicon and customer concentration
+  - ticker: MSFT
+    name: Microsoft
+    annual_form: 10-K
+    role: Cloud/AI infrastructure demand, investment and purchase commitments
+
+# P1 expansion (acquire only as needed; not default pilot inference)
+p1:
+  - ticker: AMD
+  - ticker: QCOM
+  - ticker: INTC
+  - ticker: GFS
+  - ticker: UMC
+  - ticker: AMAT
+  - ticker: LRCX
+  - ticker: KLAC
+  - ticker: COHR
+  - ticker: LITE
+  - ticker: SMCI
+  - ticker: DELL
+  - ticker: VRT
+  - ticker: GOOGL
+  - ticker: AMZN
+  - ticker: META
+  - ticker: ORCL

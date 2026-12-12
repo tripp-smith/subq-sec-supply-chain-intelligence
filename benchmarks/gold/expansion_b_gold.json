@@ -1,0 +1,42 @@
+{
+  "set_id": "expansion_b_v1",
+  "gold_version": "1",
+  "frozen_at_utc": "2026-12-08T02:00:00Z",
+  "review_status": "provisional_local_evidence",
+  "tier_gold": {
+    "E500K": {
+      "notes": "Partial-evidence tier may omit some required blocks depending on packer membership; answers below assume required FN/NVDA/ASML filings are forced into expansion packs.",
+      "answers": {
+        "B01": {"answerability": "answerable", "answer": "27.6%"},
+        "B02": {"answerability": "answerable", "answer": "$30.8 billion"},
+        "B03": {"answerability": "partially_answerable", "answer": "Thematic link only unless explicit cross-filing commercial disclosure is present."},
+        "B04": {"answerability": "answerable", "answer": "2024 PPE purchases €2,067.2M vs 2023 €2,155.6M — lower but same order of magnitude, not a collapse."},
+        "B05": {"answerability": "answerable", "answer": "Decreased from 35.1% (FY2024) to 27.6% (FY2025)."},
+        "B06": {"answerability": "answerable", "answer": "No — NVIDIA and Cisco are named."},
+        "B07": {"answerability": "answerable", "answer": "$3.42 billion"},
+        "B08": {"answerability": "answerable", "answer": "Euro (EUR)"}
+      }
+    },
+    "E2M": {
+      "notes": "Nested expansion adds more full-P0 context; gold answers for B01–B08 remain stable for these controls; B03 may become better corroborated without proving bilateral sales.",
+      "answers": {
+        "B01": {"answerability": "answerable", "answer": "27.6%"},
+        "B02": {"answerability": "answerable", "answer": "$30.8 billion"},
+        "B03": {"answerability": "partially_answerable", "answer": "Additional networking/AI demand context may corroborate themes; still insufficient for bilateral Arista–Fabrinet sales."},
+        "B04": {"answerability": "answerable", "answer": "2024 PPE purchases €2,067.2M vs 2023 €2,155.6M."},
+        "B05": {"answerability": "answerable", "answer": "Decreased from 35.1% to 27.6%."},
+        "B06": {"answerability": "answerable", "answer": "No — named NVIDIA and Cisco."},
+        "B07": {"answerability": "answerable", "answer": "$3.42 billion"},
+        "B08": {"answerability": "answerable", "answer": "Euro (EUR)"}
+      }
+    }
+  },
+  "transitions": [
+    {"question_id": "B01", "from_tier": "empty", "to_tier": "E500K", "change": "unanswerable_to_answerable_when_FN_block_present"},
+    {"question_id": "B02", "from_tier": "empty", "to_tier": "E500K", "change": "unanswerable_to_answerable_when_NVDA_block_present"},
+    {"question_id": "B03", "from_tier": "E500K", "to_tier": "E2M", "change": "partial_may_gain_corroborating_context"},
+    {"question_id": "B05", "from_tier": "E500K", "to_tier": "E2M", "change": "stable_answer"},
+    {"question_id": "B07", "from_tier": "E500K", "to_tier": "E2M", "change": "stable_control"},
+    {"question_id": "B08", "from_tier": "E500K", "to_tier": "E2M", "change": "stable_control"}
+  ]
+}
